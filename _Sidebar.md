@@ -1,7 +1,7 @@
-Architecture
+[Architecture](https://github.com/pqaidevteam/pqai/wiki/Architecture)
 
-Components
+[Components](https://github.com/pqaidevteam/pqai/wiki/Components)
 
-Plugins
+[Plugins](https://github.com/pqaidevteam/pqai/wiki/Plugins)
 
-Contribution Guidelines
+[Contribution Guidelines](https://github.com/pqaidevteam/pqai/wiki/Contributing)
