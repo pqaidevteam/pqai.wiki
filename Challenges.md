@@ -24,3 +24,4 @@ Query understanding
 * How to model and separate the ‘topic’ and ‘details’ in a prior-art search query?
 * How to segment a prior-art search query into self-contained feature sub-queries that can be searched independently?
 * How to model the logical structure of a prior-art search query (e.g. technical entities and processes described therein)?
+* How to transform a patent claim into an effective search query?
