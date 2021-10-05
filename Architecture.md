@@ -2,6 +2,8 @@
 
 PQAI has a 3-layer architecture. Think of them as a vertical stack with one layer at the bottom (component layer), one in the middle (plugin layer), and one on the top (web API layer). The top layer depends on the middle layer, which in turn depends on the bottom layer.
 
+[[/img/pqai-layers.png|diagram-showing-pqai-layers]]
+
 Let’s look at each of these layers one by one, starting from the bottom-most layer, i.e. the component layer.
 
 ## Component layer
