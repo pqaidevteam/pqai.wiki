@@ -1,15 +1,26 @@
 # Welcome to PQAI Wiki!
 
-Here you will find detailed information about how to use and contribute to PQAI.
+PQAI Wiki contains detailed technical information about PQAI.
 
-PQAI is a library of AI-based modules tuned for patent data mining. It can be used to develop and host applications for processing patent data, for example, prior-art search systems, patent landscaping tools, patent classifiers, or patent monitors.
+If you want to use or contribute to PQAI, this Wiki should be able to answer a lot of your questions. If you can't find the info you need, please create an [issue](https://github.com/pqaidevteam/pqai/issues).
 
-PQAI is written in Python 3. It can either be used as a Python package or can be run as a standalone server that exposes a Flask API ([documentation](https://github.com/pqaidevteam/pqai/blob/master/docs/README-API.md)). PQAI can be extended seamlessly to develop additional capability on top of what it provides out of the box.
+## Table of Contents
 
-[Architecture](https://github.com/pqaidevteam/pqai/wiki/Architecture)
+* [Introduction to patent searching](https://github.com/pqaidevteam/pqai/wiki/IntroPatentSearch)
 
-[Components](https://github.com/pqaidevteam/pqai/wiki/Components)
+* [What is PQAI?](https://github.com/pqaidevteam/pqai/wiki/IntroPQAI)
 
-[Plugins](https://github.com/pqaidevteam/pqai/wiki/Plugins)
+* [High-level architecture](https://github.com/pqaidevteam/pqai/wiki/Architecture)
 
-[Contributing Guidelines](https://github.com/pqaidevteam/pqai/wiki/Contributing)
+* [PQAI Components](https://github.com/pqaidevteam/pqai/wiki/Components) (microservices)
+  * [Storage](https://github.com/pqaidevteam/pqai/wiki/services/pqai-db) (pqai-db)
+  * [Encoder](https://github.com/pqaidevteam/pqai/wiki/services/pqai-encoder) (pqai-encoder)
+  * [Index](https://github.com/pqaidevteam/pqai/wiki/services/pqai-index) (pqai-index)
+  * [Classifier](https://github.com/pqaidevteam/pqai/wiki/services/pqai-classifier) (pqai-classifier)
+  * [Reranker](https://github.com/pqaidevteam/pqai/wiki/services/pqai-reranker) (pqai-reranker)
+  * [Snippet](https://github.com/pqaidevteam/pqai/wiki/services/pqai-snippet) (pqai-snippet)
+  * [Gateway](https://github.com/pqaidevteam/pqai/wiki/services/pqai-gateway) (pqai-gateway)
+
+* [PQAI API](https://github.com/pqaidevteam/pqai/wiki/APIDocs)
+* [Technical challenges](https://github.com/pqaidevteam/pqai/wiki/Challenges)
+* [Other resources on Patent Retrieval](https://github.com/mahesh-maan/awesome-patent-retrieval)
