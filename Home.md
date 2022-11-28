@@ -7,11 +7,8 @@ If you want to use or contribute to PQAI, this Wiki should be able to answer a l
 ## Table of Contents
 
 * [Introduction to patent searching](https://github.com/pqaidevteam/pqai/wiki/IntroPatentSearch)
-
 * [What is PQAI?](https://github.com/pqaidevteam/pqai/wiki/IntroPQAI)
-
 * [High-level architecture](https://github.com/pqaidevteam/pqai/wiki/Architecture)
-
 * [PQAI Components](https://github.com/pqaidevteam/pqai/wiki/Components) (microservices)
   * [Storage](https://github.com/pqaidevteam/pqai/wiki/services/pqai-db) (pqai-db)
   * [Encoder](https://github.com/pqaidevteam/pqai/wiki/services/pqai-encoder) (pqai-encoder)
@@ -20,7 +17,6 @@ If you want to use or contribute to PQAI, this Wiki should be able to answer a l
   * [Reranker](https://github.com/pqaidevteam/pqai/wiki/services/pqai-reranker) (pqai-reranker)
   * [Snippet](https://github.com/pqaidevteam/pqai/wiki/services/pqai-snippet) (pqai-snippet)
   * [Gateway](https://github.com/pqaidevteam/pqai/wiki/services/pqai-gateway) (pqai-gateway)
-
 * [PQAI API](https://github.com/pqaidevteam/pqai/wiki/APIDocs)
 * [Technical challenges](https://github.com/pqaidevteam/pqai/wiki/Challenges)
 * [Other resources on Patent Retrieval](https://github.com/mahesh-maan/awesome-patent-retrieval)
