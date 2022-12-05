@@ -12,7 +12,7 @@ Without vector indexes, search could still be performed on vectors by comparing 
 
 Vector indexes enable finding similar vectors by performing what is called "approximate neighbor searching." During indexing, a specialized data structure is created which makes it really easy (and fast) to find *some of* the closest neighbors to a given query vector. Note that the results of search from such an index are not always 100% true, but in practice (and when parameters of indexing are properly set + small number of neighbors are requested) these approximate neighbors are same as the true closest neighbors.
 
-## Code organization
+## Code structure
 
 ```
 root/

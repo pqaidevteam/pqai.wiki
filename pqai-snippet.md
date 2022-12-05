@@ -10,7 +10,7 @@ These passages can be extracted, for example, by splitting the text of the docum
 
 For long queries containing multiple sentences and paragraphs, the service also provides a sentence-level snippets, thereby creating a "mapping" between the query elements and the document.
 
-## Code organization
+## Code structure
 
 ```
 root/

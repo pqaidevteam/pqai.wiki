@@ -16,7 +16,7 @@ The service can be configured to use one of or combine the above storage mediums
 
 The users of this service don't see the storage details, although, the latency may differ from one storage medium to another (local databases would be fastest, cloud storage slowest).
 
-## Code organization
+## Code structure
 
 ```
 root

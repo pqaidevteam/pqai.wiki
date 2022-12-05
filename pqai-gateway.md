@@ -10,7 +10,7 @@ The search functionality provided by PQAI API is an example of a plugin. It orch
 
 New plugins can be created independently and used within the PQAI Gateway without needing any modifications in its codebase. All it requires is creating a new directory in the `plugins` folder and adding a `routes.py` file. This file should define API routes and provide their implementation. Plugins can have their own assets and any arbitrary modules. All of the PQAI's existing functionality is available to the plugins through the service dependencies of PQAI Gateway.
 
-## Code organization
+## Code structure
 
 ```
 root

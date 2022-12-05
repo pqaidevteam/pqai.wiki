@@ -11,7 +11,7 @@ In the real world, patent classifiers are useful for a number of reasons, such a
 
 In the PQAI search pipeline, patent classifiers can be used to identify the technology area of a search query, allowing the downstream search to narrow down on a specific segment of the prior-art database. For example, if a query is about OLED displays, patents related to pharmaceuticals can be excluded from the search. This is a way to reduce search latency without affecting accuracy of results.
 
-## Code organization
+## Code structure
 
 ```
 root

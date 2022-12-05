@@ -6,7 +6,7 @@ Representations are a critical part of any intelligent system. In patent retriev
 
 These representations are then fed to machine learning pipelines that may perform end-operations like classification, clustering, or ranking.
 
-## Code organization
+## Code structure
 
 ```
 root

@@ -18,7 +18,7 @@ In a real-world scenario, and in PQAI, the search is done in two stages, first b
 
 *NOTE: Whether the semantic similarity (i.e., similarity of their meaning) increase or decrease with the numerical score depends on the type of model. Some models provide *distance based* score. In their case, score of 2.2 means lower similarity than a score of 1.3. This is opposite for other models that provide *similarity based* scores. Of course, this is a surface level difference, because by doing an additive inverse, the scores can be flipped, but it's an important implementation level detail to be kept in mind.
 
-## Code organization
+## Code structure
 
 ```
 root/
