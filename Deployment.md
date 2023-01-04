@@ -81,7 +81,7 @@ Download files required by PQAI and extract them to the `pqai/assets` folder
 
 ```bash
 curl -o pqai-assets-latest.zip "https://s3.amazonaws.com/pqai.s3/public/pqai-assets-latest.zip"
-unzip assets.zip -d models/
+unzip pqai-assets-latest.zip -d models/
 ```
 
 ## Step 4: Set up patent database
