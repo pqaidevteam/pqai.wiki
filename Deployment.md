@@ -62,17 +62,16 @@ cd pqai
 ```
 ## Step 2: Create Python environment
 
-Create a python environment and activate it
+PQAI uses Poetry to manage dependencies. We'll install it first and then use it to install rest of the dependencies.
 
 ```bash
-python3.8 -m venv pqai-env
-source pqai-env/bin/activate
+pip install poetry==1.7.1
 ```
 
-Install Python packages required by PQAI
+Install Python packages required by PQAI:
 
 ```bash
-pip install -r requirements.txt
+poetry install
 ```
 
 ## Step 3: Get the assets
@@ -113,7 +112,7 @@ cp env .env
 
 Give suitable values to the environment variables in `.env`
 
-Now you should be able to run the PQAI service with `python3 server.py`
+Now you should be able to run the PQAI service with `poetry run python server.py`
 
 ## Step 7: Clean up
 
