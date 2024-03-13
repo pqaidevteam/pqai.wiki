@@ -42,7 +42,14 @@ Before you start, you need to:
    pip 20.0.2 from /usr/lib/python3/dist-packages/pip (python 3.8)
    ```
 
-1. have Mongo DB installed and running. Installation instructions can be found [here](https://www.digitalocean.com/community/tutorials/how-to-install-mongodb-on-ubuntu-18-04-source).
+If you don't see a version of `pip` already installed, run the following commands to install it:
+
+   ```
+   $ sudo apt update
+   $ sudo apt install python3-pip
+   ```
+
+1. have Mongo DB installed and running. Installation instructions can be found [here](https://www.mongodb.com/docs/manual/tutorial/install-mongodb-on-ubuntu/).
 
 2. a few other packages installed, which you can do by running the following command:
 
