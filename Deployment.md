@@ -69,16 +69,10 @@ cd pqai
 ```
 ## Step 2: Create Python environment
 
-PQAI uses Poetry to manage dependencies. We'll install it first and then use it to install rest of the dependencies.
-
-```bash
-pip install poetry==1.7.1
-```
-
 Install Python packages required by PQAI:
 
 ```bash
-poetry install
+pip install -r requirements.txt
 ```
 
 ## Step 3: Get the assets
